@@ -20,7 +20,7 @@
 <p style="text-align: justify;"><span style="font-weight: 400;">Hegra is also recognized by UNESCO as a World Heritage Site. It is considered an important example of Nabataean culture and architecture in the Arabian Peninsula.</span></p>
 <p style="text-align: justify;"><span style="font-weight: 400;">The site is especially interesting because it shows the connection between trade, architecture, and different cultures.</span></p>
 <h2 style="text-align: justify;"><strong>Discovering the Nabataean Tombs</strong></h2>
-<p style="text-align: justify;"><span style="font-weight: 400;">The first thing many visitors notice at </span><a href="https://whc.unesco.org/en/list/1293/"><span style="font-weight: 400;">Hegra is the tombs</span></a><span style="font-weight: 400;">. They are carved directly into the sandstone mountains and have large decorated entrances.</span></p>
+<p style="text-align: justify;"><span style="font-weight: 400;">The first thing many visitors notice at Hegra is the tombs. They are carved directly into the sandstone mountains and have large decorated entrances.</span></p>
 <p style="text-align: justify;"><span style="font-weight: 400;">Some tombs are simple, while others have impressive facades with detailed designs.</span></p>
 <p style="text-align: justify;"><span style="font-weight: 400;">As you walk around the area, you may notice:</span></p>
 <ul style="text-align: justify;">
@@ -80,6 +80,29 @@
 <p style="text-align: justify;"><span style="font-weight: 400;">The region is home to natural rock formations, old settlements, desert scenery, and palm-filled oasis landscapes.</span></p>
 <p style="text-align: justify;"><span style="font-weight: 400;">You can also explore other popular attractions in the area, including Elephant Rock and AlUla Old Town.</span></p>
 <p style="text-align: justify;"><span style="font-weight: 400;">Spending more time in AlUla helps you understand that Hegra is not an isolated attraction. It is part of a much larger cultural and natural landscape.</span></p>
+<h2 style="text-align: justify;"><strong>Planning Your Journey to Hegra: What to Know About the Saudi eVisa</strong></h2>
+<p style="text-align: justify;"><span style="font-weight: 400;">Planning a trip to Hegra is exciting, especially for travelers interested in history and ancient places. Before your journey, it is important to check the entry requirements for Saudi Arabia. Depending on your nationality, you may need a <strong><a href="https://saudi-arabia-evisa.org/">Saudi Arabia eVisa</a></strong></span><span style="font-weight: 400;">&nbsp;before traveling.</span></p>
+<p style="text-align: justify;"><span style="font-weight: 400;">Before your trip, remember to:</span></p>
+<ul style="text-align: justify;">
+<li style="font-weight: 400;"><span style="font-weight: 400;">Check your visa eligibility.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Make sure your passport is valid.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Review the latest travel requirements.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Keep your travel details ready.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Check your visa information before departure.</span></li>
+</ul>
+<p style="text-align: justify;"><span style="font-weight: 400;">Doing these simple steps early can make your trip easier. Once your travel documents are ready, you can focus on planning your Hegra experience.</span></p>
+<h2 style="text-align: justify;"><strong>From Visa Preparation to Hegra: Getting Ready for Your Saudi Adventure</strong></h2>
+<p style="text-align: justify;"><span style="font-weight: 400;">After taking care of your visa requirements, you can start planning your Hegra adventure. Hegra is famous for its ancient Nabatean tombs, large rock formations, and beautiful desert scenery.</span></p>
+<p style="text-align: justify;"><span style="font-weight: 400;">A simple checklist can help you prepare:</span></p>
+<ul style="text-align: justify;">
+<li style="font-weight: 400;"><span style="font-weight: 400;">Keep your passport and visa details with you.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Plan your transportation to Hegra.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Choose your accommodation in advance.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Make a list of places you want to see.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Leave enough time to explore Hegra comfortably.</span></li>
+</ul>
+<p style="text-align: justify;"><span style="font-weight: 400;">If you like keeping your travel information organized, <strong><a href="https://play.google.com/store/apps/details?id=com.vsupport.travelsmart">ETA Visa to Travel</a></strong></span><span style="font-weight: 400;">&nbsp;can also be a useful travel-planning option. You can use it alongside your other preparations when getting ready for your Saudi Arabia trip.</span></p>
+<p style="text-align: justify;"><span style="font-weight: 400;">With your basic travel arrangements completed, you can enjoy exploring Hegra, learning about its Nabatean heritage, and discovering the unique landscapes of AlUla.</span></p>
 <h2><strong>What Makes a Visit to Hegra Special?</strong></h2>
 <p>Hegra is not the kind of place you should rush through.</p>
 <p>The best part of the experience is often the combination of ancient monuments and the surrounding landscape. The desert is quiet, the rock formations are dramatic, and the tombs appear to rise naturally from the sandstone.</p>
