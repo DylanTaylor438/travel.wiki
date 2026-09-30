@@ -72,7 +72,7 @@
 <p><span style="font-weight: 400;"><!-- /wp:image --></span></p>
 <h2><strong>Taste Food From Different Parts of India</strong></h2>
 <p><span style="font-weight: 400;">Food is one of the easiest ways to discover Indian culture. Indian food is not the same everywhere. Every region has its own flavors, ingredients, and cooking styles. For example, North India is known for dishes such as naan, kebabs, butter chicken, and rich curries. South India is famous for dishes such as dosa, idli, sambar, and different rice dishes.</span></p>
-<p><span style="font-weight: 400;">Other regions have their own </span><a href="https://www.tasteatlas.com/india/desserts"><span style="font-weight: 400;">special foods and sweets in India</span></a><span style="font-weight: 400;">. While traveling, try to eat local food instead of choosing the same dishes everywhere.</span></p>
+<p><span style="font-weight: 400;">Other regions have their own special foods and sweets in India. While traveling, try to eat local food instead of choosing the same dishes everywhere.</span></p>
 <p><span style="font-weight: 400;">You can try:</span></p>
 <ul>
 <li style="font-weight: 400;"><span style="font-weight: 400;">Traditional thali</span></li>
@@ -150,8 +150,33 @@
 <p><span style="font-weight: 400;"><!-- wp:image {"id":90,"sizeSlug":"large","linkDestination":"none"} --></span></p>
 <figure class="wp-block-image size-large"><img class="wp-image-90" src="https://nicholascox59.wordpress.com/wp-content/uploads/2026/09/simple-ways-to-enjoy-indian-culture.jpg?w=1024" alt="" /></figure>
 <p><span style="font-weight: 400;"><!-- /wp:image --></span></p>
+
+<h2><strong>Planning Your India Trip: What to Know About the Indian eVisa</strong></h2>
+<p><span style="font-weight: 400;">Planning a trip to India is exciting, but it is also important to prepare your travel documents early. For eligible travellers, the Indian eVisa can make the visa application process more convenient.</span></p>
+<p><span style="font-weight: 400;">Before starting your application, check a few basic things:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Your passport details</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">The right eVisa category for your trip</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Required travel information</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Your planned travel dates</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">The </span><a href="https://india-evisa.it.com/india-visa-fees/"><strong>India eVisa Online fee</strong></a><span style="font-weight: 400;"> for the visa type you need</span></li>
+</ul>
+<p><span style="font-weight: 400;">Make sure all the information you provide is correct. Checking your details before submitting the application can help you avoid simple mistakes.</span></p>
+<p><span style="font-weight: 400;">After taking care of your visa requirements, you can start planning your India experience. You can visit historical monuments, explore local markets, taste traditional food, and learn about India's colourful culture.</span></p>
+<h2><strong>Getting Ready for an India Adventure: Visa and Travel Essentials</strong></h2>
+<p><span style="font-weight: 400;">Good preparation can make your India trip more comfortable. Along with booking your flights and accommodation, keep your important travel documents ready.</span></p>
+<p><span style="font-weight: 400;">If you want to </span><a href="https://eta-travel.it.com/apply-visa/india"><strong>apply for India eVisa</strong></a><span style="font-weight: 400;">, it is helpful to have these things organised:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">A valid passport</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Correct personal information</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Travel dates</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Basic trip details</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Accommodation information, if required</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Copies of important documents</span></li>
+</ul>
+<p><span style="font-weight: 400;">You can also keep digital copies of your travel documents on your phone or email. This can be useful during your journey.</span></p>
 <h2><strong>Travel Respectfully in India</strong></h2>
-<p><a href="https://www.trawell.in/india/heritage"><span style="font-weight: 400;">India has many historic and cultural places</span></a><span style="font-weight: 400;"> that are important to local communities. Travelers should treat these places with care.</span></p>
+<p>India has many historic and cultural places that are important to local communities. Travelers should treat these places with care.</p>
 <p><span style="font-weight: 400;">You can choose:</span></p>
 <ul>
 <li style="font-weight: 400;"><span style="font-weight: 400;">Local guides</span></li>
