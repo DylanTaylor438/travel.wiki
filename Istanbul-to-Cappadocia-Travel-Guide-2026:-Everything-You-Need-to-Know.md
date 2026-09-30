@@ -106,7 +106,7 @@
 <p><span style="font-weight: 400;"><!-- /wp:image --></span></p>
 
 <h2><strong>How Can a Turkey eVisa Make Your Istanbul to Cappadocia Trip Easier?</strong></h2>
-<p><span style="font-weight: 400;">Planning an Istanbul to Cappadocia trip is easier when your important travel documents are ready in advance. If you need a visa for T&uuml;rkiye, checking the </span><strong>Turkey eVisa online</strong><span style="font-weight: 400;"> process can help you prepare before your journey.</span></p>
+<p><span style="font-weight: 400;">Planning an Istanbul to Cappadocia trip is easier when your important travel documents are ready in advance. If you need a visa for T&uuml;rkiye, checking the </span><strong><a href="https://turkey-evisa.it.com/">Turkey eVisa online</a></strong><span style="font-weight: 400;"> process can help you prepare before your journey.</span></p>
 <p><span style="font-weight: 400;">Before travelling, remember these simple points:</span></p>
 <ul>
 <li style="font-weight: 400;"><span style="font-weight: 400;">Check if you need a visa based on your nationality.</span></li>
