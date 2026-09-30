@@ -34,7 +34,7 @@
 <p><span style="font-weight: 400;">Flying is one of the simplest options. Cappadocia is mainly served by two airports:</span></p>
 <ul>
 <li style="font-weight: 400;"><span style="font-weight: 400;">Kayseri Airport</span></li>
-<li style="font-weight: 400;"><a href="https://cappadocia4u.com/nevsehir-kapadokya-airport-nav/"><span style="font-weight: 400;">Nevşehir Cappadocia Airport</span></a></li>
+<li style="font-weight: 400;">Nevşehir Cappadocia Airport</li>
 </ul>
 <p><span style="font-weight: 400;">After landing, you will need to travel from the airport to your hotel. Before booking, check which airport your hotel transfer uses. This small detail can make your arrival much easier.</span></p>
 <h3><strong>Take an Overnight Bus</strong></h3>
@@ -104,6 +104,22 @@
 <p><span style="font-weight: 400;"><!-- wp:image {"id":105,"sizeSlug":"large","linkDestination":"none"} --></span></p>
 <figure class="wp-block-image size-large"><img class="wp-image-105" src="https://nicholascox59.wordpress.com/wp-content/uploads/2026/09/visit-goreme-open-air-museum.jpg?w=1024" alt="" /></figure>
 <p><span style="font-weight: 400;"><!-- /wp:image --></span></p>
+
+<h2><strong>How Can a Turkey eVisa Make Your Istanbul to Cappadocia Trip Easier?</strong></h2>
+<p><span style="font-weight: 400;">Planning an Istanbul to Cappadocia trip is easier when your important travel documents are ready in advance. If you need a visa for T&uuml;rkiye, checking the </span><strong>Turkey eVisa online</strong><span style="font-weight: 400;"> process can help you prepare before your journey.</span></p>
+<p><span style="font-weight: 400;">Before travelling, remember these simple points:</span></p>
+<ul>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Check if you need a visa based on your nationality.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Keep your passport details ready.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Check your planned travel dates.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Make sure the information you provide is correct.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Keep your visa details with your other travel documents.</span></li>
+<li style="font-weight: 400;"><span style="font-weight: 400;">Complete your visa planning before your departure.</span></li>
+</ul>
+<p><span style="font-weight: 400;">You can also use the </span><a href="https://play.google.com/store/apps/details?id=com.vsupport.travelsmart"><strong>Travel Smart Android app</strong></a><span style="font-weight: 400;"> to keep useful travel information handy while planning your trip. The app is available on the </span><strong>Google Play Store</strong><span style="font-weight: 400;">, where you can download it and use it for your travel planning.</span></p>
+<h2><strong>When Should You Apply for a Turkey eVisa for Your 2026 Cappadocia Trip?</strong></h2>
+<p><span style="font-weight: 400;">It is a good idea to check your visa requirements before your Istanbul to Cappadocia trip gets close. If you are eligible for an electronic visa, you can </span><a href="https://eta-travel.it.com/apply-visa/turkey"><strong>apply for Turkey eVisa</strong></a><span style="font-weight: 400;"> after checking the current requirements for your passport.</span></p>
+<p><span style="font-weight: 400;">Doing these things early can make your travel preparation less stressful. Once your visa arrangements are sorted, you can focus on enjoying Istanbul, Cappadocia's unique landscapes, local food, historic sites, and famous hot-air balloon views.</span></p>
 <h2><strong>How Many Days Are Enough for Cappadocia?</strong></h2>
 <p><span style="font-weight: 400;">For a first visit, </span><strong>2 to 3 full days</strong><span style="font-weight: 400;"> can give you enough time to see several major attractions.</span></p>
 <h3><strong>Day 1</strong></h3>
